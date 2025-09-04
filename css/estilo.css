@@ -1,0 +1,77 @@
+* {
+    margin: 5px;
+}
+
+.caja-grid {
+    background-color: rgb(105, 177, 170);
+    padding: 10px;
+    font-size: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    text-align: center;
+}
+
+.caja-grid .hijo1 {
+    background-color: wheat;
+    grid-column: 1/4;
+}
+
+.caja-grid .hijo2 {
+    background-color: snow;
+    grid-column: 1/2;
+    grid-row: 2/5;
+}
+
+.caja-grid .hijo3 {
+    background-color: whitesmoke;
+    grid-column: 2/3;
+    grid-row: 2/4;
+}
+
+.caja-grid .hijo4 {
+    background-color: tan;
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+
+.caja-grid .hijo5 {
+    background-color: skyblue;
+    grid-column: 3/4;
+    grid-row: 3/4;
+}
+
+.caja-grid .hijo6 {
+    background-color: rgb(0, 194, 194);
+    grid-column: 2/4;
+    grid-row: 4/5;
+}
+
+.caja-flex {
+    background-color: antiquewhite;
+    padding: 7px;
+    border: 5px;
+    border-style: solid;
+    display: flex;
+    /**/
+    /**/
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* el wrap manda a otra fila, ya sea arriba o abajo el sig contenido*/
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.caja-flex .caja-hijo {
+    background-color: darkcyan;
+    margin: 5px;
+    border: 5px;
+    border-style: solid;
+    font-size: 30px;
+    width: 200px;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+}
